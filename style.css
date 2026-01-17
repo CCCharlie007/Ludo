@@ -1,0 +1,83 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+}
+
+.red{
+    background-color: red;
+
+}
+.blue{
+    background-color: blue;
+
+}
+.green{
+    background-color: green;
+
+}
+.yellow{
+    background-color: yellow;
+
+}
+
+.main-team{
+    height: 240px;
+    width: 240px;
+
+}
+
+.box{
+    height: 40px;
+    width: 40px;
+    border: 1px solid black;
+
+}
+
+.row-1{
+    display: flex;
+
+}
+.row-2{
+    display: flex;
+
+}
+
+.box-H{
+    display: flex;
+
+}
+
+.box-main{
+    height: 120px;
+    width: 120px;
+    background: linear-gradient(to right, red, orange, yellow, green, blue, indigo, violet);
+}
+
+.main-team{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+
+.teaminnerbox{
+    width: 70%;
+    height: 70%;
+    background-color: white;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    align-items: center;
+    border: 1px solid black;
+
+}
+
+.circle{
+    height: 35%;
+    width: 35%;
+    border-radius: 100%;
+    border: 1px solid black;
+
+}
